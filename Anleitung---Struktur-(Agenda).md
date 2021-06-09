@@ -1,14 +1,14 @@
-1. Einleitung
-2. Installation
+## 1. Einleitung
+### 1. Installation
     1. Was wird benötigt
        (Aufschreiben: Caribou FW Version, Thermistor Modell)
-    2. Installation von Mainsail
-    3. Wifi-Konfiguration
-    4. Kompilierung der Firmware
-    5. Firmware auf den Drucker kopieren
-    6. Konfiguration aufspielen
-    7. Setup / Einstellungen
-       (Z-Offset, ...)
+    1. Installation von Mainsail
+    1. Wifi-Konfiguration
+    1. Kompilierung der Firmware
+    1. Firmware auf den Drucker kopieren
+    1. Konfiguration aufspielen
+    1. Setup / Einstellungen
+       (Z-Offset, Plates, ...)
     1. Drucker im Slicer hinzufügen
     1. Der erste Druck
     1. Tuning II

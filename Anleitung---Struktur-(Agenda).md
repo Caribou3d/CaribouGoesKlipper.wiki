@@ -1,5 +1,5 @@
-## 1. Einleitung
-### 1. Installation
+ 1. Einleitung
+ 1. Installation
     1. Was wird benötigt
        (Aufschreiben: Caribou FW Version, Thermistor Modell)
     1. Installation von Mainsail
